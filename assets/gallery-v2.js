@@ -6,7 +6,11 @@ function displayCategory() {
   for (const link of links) link.setAttribute("aria-current", String(link.dataset.filter === category));
   for (const section of sections) section.hidden = category !== "all" && section.dataset.category !== category;
   const count = sections.filter(section => !section.hidden).reduce((sum, section) => sum + section.querySelectorAll("article").length, 0);
-  document.querySelector("#gallery-status").textContent = count + (count === 1 ? " work" : " works");
+  const countLabel = count + (count === 1 ? " work" : " works");
+  const unavailable = requested !== "all" && category === "all";
+  document.querySelector("#gallery-status").textContent = unavailable
+    ? "This category is unavailable. Showing all " + countLabel + "."
+    : countLabel;
 }
 for (const link of links) {
   link.addEventListener("click", event => {

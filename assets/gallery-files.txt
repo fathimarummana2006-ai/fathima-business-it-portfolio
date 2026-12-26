@@ -1,7 +1,0 @@
-GUIDED PRACTICE EXAMPLE
-Basic file organization checklist
-
-1. Create a folder named Business Studies.
-2. Add folders for Notes, Assignments and Spreadsheets.
-3. Give each file a clear name and date.
-4. Keep a backup of important work.

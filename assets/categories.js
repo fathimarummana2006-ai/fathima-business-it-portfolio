@@ -4,6 +4,5 @@ export const categories = {
   "email-communication": "Email Communication",
   html: "HTML",
   "graphic-design": "Graphic Design",
-  "computer-literacy": "Computer Literacy",
   "software-engineering": "Software Engineering",
 };
