@@ -1,0 +1,5 @@
+Product,Units,Price,Total
+Tea,12,150,=B2*C2
+Coffee,8,200,=B3*C3
+Juice,10,180,=B4*C4
+Total,,,=SUM(D2:D4)

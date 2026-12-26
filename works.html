@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Works | Fathima Rummanah Rishan</title>
+  <meta name="description" content="Explore academic assignments and clearly labelled beginner practice examples in design, business and IT.">
+  <link rel="stylesheet" href="./assets/gallery.css">
+  <script defer src="./assets/gallery.js"></script>
+</head>
+<body>
+  <header class="gallery-header">
+    <a class="brand" href="./index.html"><span class="monogram">FR</span><span>Fathima Rummanah Rishan</span></a>
+    <a class="back-link" href="./index.html#skills">← Back to portfolio</a>
+  </header>
+  <main class="gallery-main">
+    <section class="gallery-intro">
+      <p class="eyebrow">Business &amp; IT portfolio</p>
+      <h1>My <em>works.</em></h1>
+      <p>Explore my academic assignments and beginner practice examples. Guided examples are included for learning and are labelled separately.</p>
+    </section>
+    <section aria-labelledby="gallery-heading">
+      <div class="gallery-toolbar">
+        <div><p class="eyebrow">Project gallery</p><h2 id="gallery-heading">Browse the work</h2></div>
+        <label>Filter by skill
+          <select id="gallery-filter">
+            <option value="all">All work</option>
+            <option value="graphic-design">Graphic Design</option>
+            <option value="software-engineering">Software Engineering</option>
+            <option value="html">HTML</option>
+            <option value="microsoft-word">Microsoft Word</option>
+            <option value="microsoft-excel">Microsoft Excel</option>
+            <option value="email-communication">Email Communication</option>
+            <option value="computer-literacy">Computer Literacy</option>
+          </select>
+        </label>
+      </div>
+      <p id="gallery-count" class="count" aria-live="polite"></p>
+      <div class="gallery-grid">
+        <article class="gallery-card" data-category="graphic-design">
+          <div class="art-image"><img src="./assets/gallery-boba-logo.png" alt="Illustrated bubble tea cup with colourful circles" loading="lazy"></div>
+          <div class="card-body"><p class="tag">Academic assignment · Graphic Design</p><h3>Boba Logo</h3>
+            <p>A bubble tea illustration using simple shapes and bright colours.</p>
+            <details><summary>View work</summary><img class="full-art" src="./assets/gallery-boba-logo.png" alt="Boba logo artwork"><p>Practice focus was using shapes, colour and illustration.</p><a href="./assets/gallery-boba-logo.png" download>Save image</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="graphic-design">
+          <div class="art-image"><img src="./assets/gallery-boba-brand.png" alt="Moana’s Boba World brand design with pastel circles" loading="lazy"></div>
+          <div class="card-body"><p class="tag">Academic assignment · Graphic Design</p><h3>Boba Brand Card</h3>
+            <p>A brand card design using a name, short tagline and pastel dots.</p>
+            <details><summary>View work</summary><img class="full-art" src="./assets/gallery-boba-brand.png" alt="Moana’s Boba World brand card artwork"><p>Practice focus was typography and a consistent colour palette.</p><a href="./assets/gallery-boba-brand.png" download>Save image</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="software-engineering">
+          <div class="sample-art"><span>Py</span><small>Python project</small></div>
+          <div class="card-body"><p class="tag">Academic assignment · Python</p><h3>Student Attendance System</h3>
+            <p>A console program that records daily attendance and calculates a percentage.</p>
+            <details><summary>View work</summary><p>The program uses input, a list, a loop and conditions to print an attendance report. The original assignment also discusses possible future improvements.</p><pre data-preview="gallery-attendance.txt" data-loaded="true"># Student Attendance System
+student_name = input(&quot;Enter student name: &quot;)
+student_id = input(&quot;Enter student ID: &quot;)
+days = int(input(&quot;Enter total number of days: &quot;))
+
+attendance = []
+
+for i in range(days):
+    status = input(f&quot;Day {i+1} (P/A): &quot;).upper()
+    if status == &quot;P&quot;:
+        attendance.append(1)
+    else:
+        attendance.append(0)
+
+total_present = sum(attendance)
+percentage = (total_present / days) * 100
+
+print(&quot;\n--- Attendance Report ---&quot;)
+print(f&quot;Name: {student_name}&quot;)
+print(f&quot;ID: {student_id}&quot;)
+print(f&quot;Total Days: {days}&quot;)
+print(f&quot;Days Present: {total_present}&quot;)
+print(f&quot;Attendance Percentage: {percentage:.2f}%&quot;)
+
+if percentage &gt;= 80:
+    print(&quot;Status: Excellent Attendance&quot;)
+elif percentage &gt;= 60:
+    print(&quot;Status: Good Attendance&quot;)
+else:
+    print(&quot;Status: Needs Improvement&quot;)</pre><a href="./assets/gallery-attendance.txt" download="Student Attendance System.py">Save Python source</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="html">
+          <div class="sample-art"><span>&lt;/&gt;</span><small>HTML</small></div>
+          <div class="card-body"><p class="tag">Guided practice · HTML</p><h3>Simple Café Page</h3>
+            <p>A basic page with a menu, opening hours and a footer.</p>
+            <details><summary>View work</summary><p>This guided example uses headings, sections and a list. The café is fictional.</p><a href="./assets/gallery-html.html" target="_blank" rel="noopener">Open example page ↗</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="microsoft-excel">
+          <div class="sample-art"><span>Σ</span><small>Spreadsheet</small></div>
+          <div class="card-body"><p class="tag">Guided practice · Microsoft Excel</p><h3>Basic Sales Sheet</h3>
+            <p>A small fictional sales table with multiplication and a SUM formula.</p>
+            <details><summary>View work</summary><p>Open the CSV in Excel to explore the example formulas and edit the values.</p><pre data-preview="gallery-sales.csv" data-loaded="true">Product,Units,Price,Total
+Tea,12,150,=B2*C2
+Coffee,8,200,=B3*C3
+Juice,10,180,=B4*C4
+Total,,,=SUM(D2:D4)
+</pre><a href="./assets/gallery-sales.csv" download>Save spreadsheet CSV</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="microsoft-word">
+          <div class="sample-art"><span>W</span><small>Document</small></div>
+          <div class="card-body"><p class="tag">Guided practice · Microsoft Word</p><h3>Short Business Report</h3>
+            <p>A simple report with a purpose, product list and next steps.</p>
+            <details><summary>View work</summary><p>The editable RTF document opens in Microsoft Word. It uses a fictional café as the example.</p><a href="./assets/gallery-report.rtf" download>Save Word practice document</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="email-communication">
+          <div class="sample-art"><span>✉</span><small>Communication</small></div>
+          <div class="card-body"><p class="tag">Guided practice · Email Communication</p><h3>Meeting Request Email</h3>
+            <p>A short example of a polite message asking for meeting details.</p>
+            <details><summary>View work</summary><pre data-preview="gallery-email.txt" data-loaded="true">GUIDED PRACTICE EXAMPLE — fictional details
+
+Subject: Request for meeting information
+
+Dear Team,
+
+Could you please share the time and location of the next meeting? I would like to prepare my notes in advance.
+
+Thank you for your help.
+
+Kind regards,
+Student
+</pre><a href="./assets/gallery-email.txt" download>Save email example</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="software-engineering">
+          <div class="sample-art"><span>+ −</span><small>Python practice</small></div>
+          <div class="card-body"><p class="tag">Guided practice · Python</p><h3>Basic Calculator</h3>
+            <p>A beginner exercise for arithmetic with two numbers.</p>
+            <details><summary>View work</summary><pre data-preview="gallery-calculator.txt" data-loaded="true"># Guided practice example: basic Python calculator
+first = float(input(&quot;Enter the first number: &quot;))
+second = float(input(&quot;Enter the second number: &quot;))
+print(&quot;Sum:&quot;, first + second)
+print(&quot;Difference:&quot;, first - second)
+print(&quot;Product:&quot;, first * second)
+if second != 0:
+    print(&quot;Quotient:&quot;, first / second)
+else:
+    print(&quot;Division by zero is not available.&quot;)
+</pre><a href="./assets/gallery-calculator.txt" download="Basic Calculator.py">Save Python example</a></details>
+          </div>
+        </article>
+        <article class="gallery-card" data-category="computer-literacy">
+          <div class="sample-art"><span>▤</span><small>Computer literacy</small></div>
+          <div class="card-body"><p class="tag">Guided practice · Computer Literacy</p><h3>File Organisation Checklist</h3>
+            <p>A basic checklist for arranging study files into folders.</p>
+            <details><summary>View work</summary><pre data-preview="gallery-files.txt" data-loaded="true">GUIDED PRACTICE EXAMPLE
+Basic file organization checklist
+
+1. Create a folder named Business Studies.
+2. Add folders for Notes, Assignments and Spreadsheets.
+3. Give each file a clear name and date.
+4. Keep a backup of important work.
+</pre><a href="./assets/gallery-files.txt" download>Save checklist</a></details>
+          </div>
+        </article>
+      </div>
+      <p id="empty-gallery" hidden>No work in this category yet.</p>
+    </section>
+  </main>
+  <footer class="gallery-footer"><a href="./index.html#skills">← Return to the growing toolkit</a></footer>
+</body>
+</html>
